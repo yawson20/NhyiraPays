@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction</title>
+    <link rel="stylesheet" href="transaction.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Transaction Portal</h1>
+        <div class="transaction-form">
+            <h2> New Transaction</h2>
+            <form>
+                <label for="name">Customer Name:</label>
+                <input type="text" id="name" placeholder="Enter customer name" required>
+
+                <label for="receiver">Receiver Account:</label>
+                <input type="text" id="receiver" placeholder="Enter receiver account" name="receiver" required>
+
+                <label for="amount">Amount (GH₵):</label>
+                <input type="number" id="amount" placeholder="Enter amount" required>
+
+                <label for="type">Transaction Type</label>
+                <select id="type" name="type" required>
+                    <option value="">Select type</option>
+                    <option value="deposit">Deposit</option>
+                    <option value="withdrawal">Withdrawal</option>
+                    <option value="transfer">Transfer</option>
+                </select>    
+
+                <button type="submit">Submit Transaction</button>
+            </form>
+        </div>
+        <button class="back-button" onclick="window.history.back()">Go Back</button>
+    </div>
+</body>
+</html>

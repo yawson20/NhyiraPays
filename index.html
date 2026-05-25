@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <div class="login-box">
+
+    <img src="nyhirapay_logo_1.png" class="logo-img">
+
+   
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="login-box">
+            <h1>NhyiraPay</h1>
+            <p>Secure Transaction Login</p>
+
+            <form onsubmit="return loginUser(event)">
+
+    <label>Username</label>
+    <input type="text" id="username" placeholder="Enter username" required>
+
+    <label>Password</label>
+    <input type="password" id="password" placeholder="Enter password" required>
+
+    <p id="error" style="color:red;"></p>
+
+    <button type="submit">Login</button>
+
+</form>
+
+            <p class="footer-text">
+    Don’t have an account?
+    <a href="signup.html">Sign Up</a>
+</p>
+        </div>
+    </div>
+
+</body>
+</html>
